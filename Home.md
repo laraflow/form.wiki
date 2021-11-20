@@ -27,3 +27,18 @@ php artisan vendor:publish --tag=form-config
 composer dump-autoload
 ```
 * Done. Now you can fully utilize every form elements from these package
+
+### Contributing
+
+Thank you for considering contributing to the Form!
+The contribution guide can be found in the [Form Wiki](https://github.com/hafijul233/form/wiki/).
+
+### Security Vulnerabilities
+
+If you discover a security vulnerability within Form Package,
+please send an e-mail to Mohammad Hafijul Islam via [hafijul233@gmail.com](mailto:hafijul233@gmail.com).
+All security vulnerabilities will be promptly addressed.
+
+### License
+
+The Form is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
